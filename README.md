@@ -19,9 +19,9 @@ C# 7.3, Windows Forms (.NET Framework 4.8), System.IO və Newtonsoft.Json (NuGet
 
 Nümunə fayldakı 7 tələbədən 3-ü cədvəldə görünür. Digər 4 elementin xətaları aşağıda göstərilir.
 
-![Üç düzgün tələbə və dörd xəta](screenshots/success.png)
+![Üç düzgün tələbə və dörd xəta](screenshots/ugurlu.png)
 
 Proqramın işlədiyi qovluqda `students.json` olmadıqda bu mesaj görünür.
 
-![Fayl tapılmadıqda xəta mesajı](screenshots/file-not-found(2).png)
+![Fayl tapılmadıqda xəta mesajı](screenshots/xeta.png)
 
