@@ -23,5 +23,5 @@ Nümunə fayldakı 7 tələbədən 3-ü cədvəldə görünür. Digər 4 element
 
 Proqramın işlədiyi qovluqda `students.json` olmadıqda bu mesaj görünür.
 
-![Fayl tapılmadıqda xəta mesajı](screenshots/file-not-found (2).png)
+![Fayl tapılmadıqda xəta mesajı](screenshots/file-not-found(2).png)
 
